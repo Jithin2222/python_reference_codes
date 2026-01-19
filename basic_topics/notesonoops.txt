@@ -1,0 +1,22 @@
+
+What is OOP?
+Answer:
+Object-Oriented Programming is a paradigm that models programs as collections of interacting objects, which encapsulate state (attributes) and behavior (methods). OOP promotes modularity, code reuse (inheritance), and abstraction.
+
+What is Python? Why is it popular?
+
+What it is (short):
+Python is a high-level, general-purpose programming language designed for readability and rapid development. It supports multiple programming paradigms (procedural, object-oriented, and functional).
+
+Why is self given as an argument in the method definition?
+
+ Explanation of self:
+
+self refers to the current instance (object) of the class.
+When you call a method using an object like this:
+
+obj_1.class_method()
+Python automatically passes the object (obj_1) as the first argument to the method.
+Internally, Python executes:
+    My_class.class_method(obj_1)
+That’s why the method definition must include self — so it can refer to the specific object that called it.
